@@ -43,7 +43,7 @@ README.md               este arquivo
 | Item | Valor |
 |---|---|
 | Fonte do ranking | Kworb — *Spotify Most Streamed Songs of All Time* (`https://kworb.net/spotify/songs.html`) |
-| Data de referência | **28/11/2026** (página consultada nesta data; o Kworb atualiza diariamente) |
+| Data de referência | **29/11/2026** (página consultada nesta data; o Kworb atualiza diariamente) |
 | Conferência | Wikipedia — *List of Spotify streaming records*, tabela do top 100 atualizada em 19/09/2026 |
 | O que é medido | Streams acumulados de cada faixa no Spotify, desde o lançamento |
 
@@ -75,138 +75,138 @@ O player funciona abrindo o `index.html` direto ou num servidor local, desde que
 ## As 128 músicas
 
 <!-- tabela:inicio (gerada por tools/atualizar-dados.mjs) -->
-`Cab.` é a cabeça de chave. `Kworb` é a posição original no ranking do Kworb em 28/11/2026.
+`Cab.` é a cabeça de chave. `Kworb` é a posição original no ranking do Kworb em 29/11/2026.
 
 | Cab. | Kworb | Música | Artista(s) | Streams |
 |---:|---:|---|---|---:|
-| 1 | 1 | Blinding Lights | The Weeknd | 5.699.412.365 |
-| 2 | 2 | Shape of You | Ed Sheeran | 5.207.445.467 |
-| 3 | 3 | Sweater Weather | The Neighbourhood | 5.062.163.972 |
-| 4 | 4 | Starboy | The Weeknd com Daft Punk | 4.890.447.824 |
-| 5 | 5 | As It Was | Harry Styles | 4.732.349.319 |
-| 6 | 6 | One Dance | Drake com Wizkid, Kyla | 4.586.552.086 |
-| 7 | 7 | Sunflower | Post Malone com Swae Lee | 4.575.504.326 |
-| 8 | 8 | Someone You Loved | Lewis Capaldi | 4.511.585.288 |
-| 9 | 9 | Perfect | Ed Sheeran | 4.201.735.746 |
-| 10 | 10 | Die With A Smile | Lady Gaga com Bruno Mars | 4.174.858.932 |
-| 11 | 11 | STAY | Justin Bieber | 4.149.900.370 |
-| 12 | 12 | I Wanna Be Yours | Arctic Monkeys | 4.138.696.542 |
-| 13 | 13 | BIRDS OF A FEATHER | Billie Eilish | 4.130.699.268 |
-| 14 | 14 | Yellow | Coldplay | 4.112.360.147 |
-| 15 | 15 | The Night We Met | Lord Huron | 4.060.728.348 |
-| 16 | 16 | Riptide | Vance Joy | 4.031.569.309 |
-| 17 | 17 | Believer | Imagine Dragons | 4.027.612.741 |
-| 18 | 18 | Heat Waves | Glass Animals | 4.011.001.539 |
-| 19 | 19 | Closer | The Chainsmokers com Halsey | 3.975.636.100 |
-| 20 | 20 | lovely | Billie Eilish com Khalid | 3.950.631.498 |
-| 21 | 21 | Every Breath You Take | The Police | 3.903.802.299 |
-| 22 | 22 | Iris | The Goo Goo Dolls | 3.895.942.329 |
-| 23 | 23 | Something Just Like This | The Chainsmokers com Coldplay | 3.853.580.722 |
-| 24 | 24 | Another Love | Tom Odell | 3.788.543.325 |
-| 25 | 25 | Say You Won't Let Go | James Arthur | 3.753.787.144 |
-| 26 | 26 | Counting Stars | OneRepublic | 3.747.384.533 |
-| 27 | 27 | Take Me To Church | Hozier | 3.667.360.957 |
-| 28 | 28 | Locked Out of Heaven | Bruno Mars | 3.630.518.286 |
-| 29 | 29 | Viva La Vida | Coldplay | 3.629.363.616 |
-| 30 | 30 | Mr. Brightside | The Killers | 3.628.807.424 |
-| 31 | 31 | Photograph | Ed Sheeran | 3.628.313.198 |
-| 32 | 32 | Can't Hold Us | Macklemore & Ryan Lewis com Ray Dalton | 3.604.148.776 |
-| 33 | 33 | Just the Way You Are | Bruno Mars | 3.586.129.850 |
-| 34 | 34 | Dance Monkey | Tones And I | 3.552.638.337 |
-| 35 | 35 | Cruel Summer | Taylor Swift | 3.546.771.599 |
-| 36 | 36 | Die For You | The Weeknd | 3.522.628.071 |
-| 37 | 37 | That's What I Like | Bruno Mars | 3.494.067.771 |
-| 38 | 38 | rockstar | Post Malone com 21 Savage | 3.493.354.472 |
-| 39 | 39 | In the End | Linkin Park | 3.486.595.630 |
-| 40 | 40 | Señorita | Shawn Mendes com Camila Cabello | 3.482.688.617 |
-| 41 | 41 | Watermelon Sugar | Harry Styles | 3.449.982.052 |
-| 42 | 42 | Love Yourself | Justin Bieber | 3.440.219.952 |
-| 43 | 43 | Billie Jean | Michael Jackson | 3.398.636.908 |
-| 44 | 44 | When I Was Your Man | Bruno Mars | 3.379.984.608 |
-| 45 | 45 | Don’t Start Now | Dua Lipa | 3.374.084.930 |
-| 46 | 46 | Circles | Post Malone | 3.352.365.877 |
-| 47 | 47 | Bohemian Rhapsody | Queen | 3.347.241.504 |
-| 48 | 48 | Let Me Love You | DJ Snake com Justin Bieber | 3.316.997.606 |
-| 49 | 49 | Without Me | Eminem | 3.314.558.182 |
-| 50 | 50 | Wake Me Up | Avicii | 3.300.507.938 |
-| 51 | 51 | Thinking out Loud | Ed Sheeran | 3.284.981.164 |
-| 52 | 52 | Treat You Better | Shawn Mendes | 3.283.891.723 |
-| 53 | 53 | goosebumps | Travis Scott com Kendrick Lamar | 3.281.865.431 |
-| 54 | 54 | Creep | Radiohead | 3.279.043.084 |
-| 55 | 55 | All The Stars | Kendrick Lamar com SZA | 3.269.869.608 |
-| 56 | 56 | Espresso | Sabrina Carpenter | 3.269.054.924 |
-| 57 | 57 | Beautiful Things | Benson Boone | 3.268.365.954 |
-| 58 | 58 | All Of Me | John Legend | 3.258.075.750 |
-| 59 | 59 | Stressed Out | Twenty One Pilots | 3.248.554.406 |
+| 1 | 1 | Blinding Lights | The Weeknd | 5.700.670.442 |
+| 2 | 2 | Shape of You | Ed Sheeran | 5.208.870.569 |
+| 3 | 3 | Sweater Weather | The Neighbourhood | 5.064.370.109 |
+| 4 | 4 | Starboy | The Weeknd com Daft Punk | 4.892.139.378 |
+| 5 | 5 | As It Was | Harry Styles | 4.733.699.673 |
+| 6 | 6 | One Dance | Drake com Wizkid, Kyla | 4.588.035.175 |
+| 7 | 7 | Sunflower | Post Malone com Swae Lee | 4.576.893.037 |
+| 8 | 8 | Someone You Loved | Lewis Capaldi | 4.512.545.382 |
+| 9 | 9 | Perfect | Ed Sheeran | 4.202.611.928 |
+| 10 | 10 | Die With A Smile | Lady Gaga com Bruno Mars | 4.177.107.879 |
+| 11 | 11 | STAY | The Kid LAROI | 4.150.847.756 |
+| 12 | 12 | I Wanna Be Yours | Arctic Monkeys | 4.140.636.745 |
+| 13 | 13 | BIRDS OF A FEATHER | Billie Eilish | 4.132.677.579 |
+| 14 | 14 | Yellow | Coldplay | 4.113.916.667 |
+| 15 | 15 | The Night We Met | Lord Huron | 4.062.293.548 |
+| 16 | 16 | Riptide | Vance Joy | 4.032.967.136 |
+| 17 | 17 | Believer | Imagine Dragons | 4.028.495.467 |
+| 18 | 18 | Heat Waves | Glass Animals | 4.012.124.841 |
+| 19 | 19 | Closer | The Chainsmokers com Halsey | 3.976.863.219 |
+| 20 | 20 | lovely | Billie Eilish com Khalid | 3.951.629.929 |
+| 21 | 21 | Every Breath You Take | The Police | 3.905.692.673 |
+| 22 | 22 | Iris | The Goo Goo Dolls | 3.898.118.887 |
+| 23 | 23 | Something Just Like This | The Chainsmokers com Coldplay | 3.854.617.397 |
+| 24 | 24 | Another Love | Tom Odell | 3.789.801.158 |
+| 25 | 25 | Say You Won't Let Go | James Arthur | 3.754.536.986 |
+| 26 | 26 | Counting Stars | OneRepublic | 3.748.641.967 |
+| 27 | 27 | Take Me To Church | Hozier | 3.668.333.438 |
+| 28 | 28 | Locked out of Heaven | Bruno Mars | 3.632.147.185 |
+| 29 | 29 | Mr. Brightside | The Killers | 3.630.909.440 |
+| 30 | 30 | Viva La Vida | Coldplay | 3.630.637.504 |
+| 31 | 31 | Photograph | Ed Sheeran | 3.629.332.404 |
+| 32 | 32 | Can't Hold Us | Macklemore & Ryan Lewis com Ray Dalton | 3.605.135.407 |
+| 33 | 33 | Just The Way You Are | Bruno Mars | 3.587.473.322 |
+| 34 | 34 | Dance Monkey | Tones And I | 3.553.155.317 |
+| 35 | 35 | Cruel Summer | Taylor Swift | 3.547.532.421 |
+| 36 | 36 | Die For You | The Weeknd | 3.523.980.297 |
+| 37 | 37 | That's What I Like | Bruno Mars | 3.495.551.349 |
+| 38 | 38 | rockstar | Post Malone com 21 Savage | 3.493.852.481 |
+| 39 | 39 | In the End | Linkin Park | 3.488.145.460 |
+| 40 | 40 | Señorita | Shawn Mendes com Camila Cabello | 3.483.487.911 |
+| 41 | 41 | Watermelon Sugar | Harry Styles | 3.450.685.361 |
+| 42 | 42 | Love Yourself | Justin Bieber | 3.441.330.705 |
+| 43 | 43 | Billie Jean | Michael Jackson | 3.400.464.718 |
+| 44 | 44 | When I Was Your Man | Bruno Mars | 3.381.102.309 |
+| 45 | 45 | Don’t Start Now | Dua Lipa | 3.374.740.282 |
+| 46 | 46 | Circles | Post Malone | 3.353.292.660 |
+| 47 | 47 | Bohemian Rhapsody | Queen | 3.348.240.615 |
+| 48 | 48 | Let Me Love You | DJ Snake com Justin Bieber | 3.318.235.717 |
+| 49 | 49 | Without Me | Eminem | 3.315.677.057 |
+| 50 | 50 | Wake Me Up | Avicii | 3.301.342.929 |
+| 51 | 51 | Treat You Better | Shawn Mendes | 3.285.953.309 |
+| 52 | 52 | Thinking out Loud | Ed Sheeran | 3.285.899.730 |
+| 53 | 53 | goosebumps | Travis Scott com Kendrick Lamar | 3.282.717.201 |
+| 54 | 54 | Creep | Radiohead | 3.281.001.032 |
+| 55 | 55 | All The Stars | Kendrick Lamar com SZA | 3.271.169.924 |
+| 56 | 56 | Espresso | Sabrina Carpenter | 3.270.079.644 |
+| 57 | 57 | Beautiful Things | Benson Boone | 3.269.777.072 |
+| 58 | 58 | All Of Me | John Legend | 3.259.033.470 |
+| 59 | 59 | Stressed Out | Twenty One Pilots | 3.249.574.444 |
 | 60 | 60 | Lucid Dreams | Juice WRLD | 3.247.697.295 |
-| 61 | 61 | God's Plan | Drake | 3.244.066.452 |
-| 62 | 62 | Do I Wanna Know? | Arctic Monkeys | 3.241.065.740 |
-| 63 | 63 | The Hills | The Weeknd | 3.231.164.693 |
-| 64 | 64 | Shallow | Lady Gaga com Bradley Cooper | 3.224.288.120 |
-| 65 | 65 | Wonderwall | Oasis | 3.217.676.874 |
-| 66 | 66 | See You Again | Tyler, The Creator com Kali Uchis | 3.213.152.474 |
-| 67 | 67 | Demons | Imagine Dragons | 3.209.431.087 |
-| 68 | 68 | Smells Like Teen Spirit | Nirvana | 3.194.891.753 |
-| 69 | 69 | Thunder | Imagine Dragons | 3.166.533.179 |
-| 70 | 70 | Unforgettable | French Montana com Swae Lee | 3.161.371.894 |
-| 71 | 71 | Seven | Jung Kook com Latto | 3.156.867.822 |
-| 72 | 72 | 505 | Arctic Monkeys | 3.156.698.897 |
-| 73 | 73 | Sorry | Justin Bieber | 3.154.651.406 |
-| 74 | 75 | No Role Modelz | J. Cole | 3.113.343.056 |
-| 75 | 76 | End of Beginning | Djo | 3.100.342.082 |
-| 76 | 77 | Lose Yourself | Eminem | 3.088.018.691 |
-| 77 | 78 | There's Nothing Holdin' Me Back | Shawn Mendes | 3.083.987.956 |
-| 78 | 79 | The Scientist | Coldplay | 3.083.519.026 |
-| 79 | 80 | Don't Stop Believin' | Journey | 3.079.578.316 |
-| 80 | 81 | Dreams | Fleetwood Mac | 3.046.823.489 |
-| 81 | 82 | Flowers | Miley Cyrus | 3.041.882.575 |
-| 82 | 83 | HUMBLE. | Kendrick Lamar | 3.029.676.358 |
-| 83 | 84 | drivers license | Olivia Rodrigo | 3.026.053.357 |
-| 84 | 85 | Take On Me | a-ha | 3.011.951.683 |
-| 85 | 86 | Numb | Linkin Park | 3.011.794.330 |
-| 86 | 87 | bad guy | Billie Eilish | 3.010.751.440 |
-| 87 | 88 | One Of The Girls | The Weeknd com JENNIE, Lily-Rose Depp | 2.986.245.342 |
-| 88 | 89 | 7 rings | Ariana Grande | 2.982.329.289 |
-| 89 | 90 | Sweet Child O' Mine | Guns N' Roses | 2.981.119.368 |
-| 90 | 91 | Kill Bill | SZA | 2.954.244.080 |
-| 91 | 92 | Let Her Go | Passenger | 2.949.183.803 |
-| 92 | 93 | Save Your Tears | The Weeknd | 2.916.946.421 |
-| 93 | 94 | Payphone | Maroon 5 com Wiz Khalifa | 2.892.405.043 |
-| 94 | 95 | Cold Heart | Elton John com Dua Lipa, PNAU | 2.866.078.762 |
-| 95 | 96 | Lean On | Major Lazer com MØ, DJ Snake | 2.861.723.428 |
-| 96 | 97 | Uptown Funk | Mark Ronson com Bruno Mars | 2.860.013.238 |
-| 97 | 98 | Danza Kuduro | Don Omar com Lucenzo | 2.859.343.084 |
-| 98 | 99 | Africa | TOTO | 2.843.515.554 |
-| 99 | 100 | One Kiss | Calvin Harris com Dua Lipa | 2.841.201.320 |
-| 100 | 101 | Don't Stop Me Now | Queen | 2.835.828.068 |
-| 101 | 102 | We Don't Talk Anymore | Charlie Puth com Selena Gomez | 2.832.988.413 |
-| 102 | 103 | Somewhere Only We Know | Keane | 2.804.152.949 |
-| 103 | 104 | Night Changes | One Direction | 2.802.700.578 |
-| 104 | 105 | LA CANCIÓN | J Balvin com Bad Bunny | 2.791.971.371 |
-| 105 | 106 | Everybody Wants To Rule The World | Tears For Fears | 2.789.886.238 |
-| 106 | 107 | Hips Don't Lie | Shakira com Wyclef Jean | 2.780.703.486 |
-| 107 | 108 | Someone Like You | Adele | 2.769.634.501 |
-| 108 | 109 | good 4 u | Olivia Rodrigo | 2.763.564.214 |
-| 109 | 110 | We Found Love | Calvin Harris com Rihanna | 2.762.877.453 |
-| 110 | 111 | Happier | Marshmello com Bastille | 2.744.609.665 |
-| 111 | 112 | Lose Control | Teddy Swims | 2.743.334.930 |
-| 112 | 113 | APT. | ROSÉ com Bruno Mars | 2.723.444.977 |
-| 113 | 114 | Gangsta's Paradise | Coolio com L.V. | 2.722.267.490 |
-| 114 | 115 | Levitating | Dua Lipa | 2.720.477.548 |
-| 115 | 116 | SICKO MODE | Travis Scott com Drake | 2.714.423.055 |
-| 116 | 117 | Lush Life | Zara Larsson | 2.707.297.141 |
-| 117 | 118 | Attention | Charlie Puth | 2.702.385.749 |
-| 118 | 119 | Me Rehúso | Danny Ocean | 2.697.937.213 |
-| 119 | 120 | The Less I Know The Better | Tame Impala | 2.697.334.670 |
-| 120 | 121 | Stitches | Shawn Mendes | 2.696.790.798 |
-| 121 | 122 | Apocalypse | Cigarettes After Sex | 2.690.302.915 |
-| 122 | 123 | Blank Space | Taylor Swift | 2.686.550.696 |
-| 123 | 124 | 7 Years | Lukas Graham | 2.676.018.522 |
-| 124 | 125 | New Rules | Dua Lipa | 2.675.122.235 |
-| 125 | 126 | Somebody That I Used To Know | Gotye com Kimbra | 2.675.001.071 |
-| 126 | 127 | Pumped Up Kicks | Foster The People | 2.670.798.621 |
-| 127 | 128 | I'm Not The Only One | Sam Smith | 2.660.181.430 |
-| 128 | 129 | Mockingbird | Eminem | 2.660.092.557 |
+| 61 | 61 | God's Plan | Drake | 3.244.987.518 |
+| 62 | 62 | Do I Wanna Know? | Arctic Monkeys | 3.242.733.728 |
+| 63 | 63 | The Hills | The Weeknd | 3.232.142.642 |
+| 64 | 64 | Shallow | Lady Gaga com Bradley Cooper | 3.225.019.255 |
+| 65 | 65 | Wonderwall | Oasis | 3.219.389.419 |
+| 66 | 66 | See You Again | Tyler, The Creator com Kali Uchis | 3.214.382.832 |
+| 67 | 67 | Demons | Imagine Dragons | 3.210.313.688 |
+| 68 | 68 | Smells Like Teen Spirit | Nirvana | 3.196.213.809 |
+| 69 | 69 | Thunder | Imagine Dragons | 3.167.350.812 |
+| 70 | 70 | Unforgettable | French Montana com Swae Lee | 3.162.649.391 |
+| 71 | 71 | 505 | Arctic Monkeys | 3.158.325.310 |
+| 72 | 72 | Seven | Jung Kook com Latto | 3.157.766.684 |
+| 73 | 73 | Sorry | Justin Bieber | 3.155.675.573 |
+| 74 | 75 | No Role Modelz | J. Cole | 3.114.325.969 |
+| 75 | 76 | End of Beginning | Djo | 3.102.546.777 |
+| 76 | 77 | Lose Yourself | Eminem | 3.088.922.459 |
+| 77 | 78 | There's Nothing Holdin' Me Back | Shawn Mendes | 3.085.375.057 |
+| 78 | 79 | The Scientist | Coldplay | 3.084.516.726 |
+| 79 | 80 | Don't Stop Believin' | Journey | 3.080.617.025 |
+| 80 | 81 | Dreams | Fleetwood Mac | 3.048.228.692 |
+| 81 | 82 | Flowers | Miley Cyrus | 3.042.667.770 |
+| 82 | 83 | HUMBLE. | Kendrick Lamar | 3.030.173.950 |
+| 83 | 84 | drivers license | Olivia Rodrigo | 3.027.054.451 |
+| 84 | 85 | Take on Me | a-ha | 3.013.088.897 |
+| 85 | 86 | Numb | Linkin Park | 3.013.087.711 |
+| 86 | 87 | bad guy | Billie Eilish | 3.011.177.001 |
+| 87 | 88 | One Of The Girls | The Weeknd com JENNIE, Lily-Rose Depp | 2.988.111.402 |
+| 88 | 89 | 7 rings | Ariana Grande | 2.983.085.352 |
+| 89 | 90 | Sweet Child O' Mine | Guns N' Roses | 2.982.414.741 |
+| 90 | 91 | Kill Bill | SZA | 2.955.011.621 |
+| 91 | 92 | Let Her Go | Passenger | 2.949.834.053 |
+| 92 | 93 | Save Your Tears | The Weeknd | 2.917.941.451 |
+| 93 | 94 | Payphone | Maroon 5 com Wiz Khalifa | 2.893.728.071 |
+| 94 | 95 | Cold Heart | Elton John com Dua Lipa, PNAU | 2.866.747.918 |
+| 95 | 96 | Lean On | Major Lazer com MØ, DJ Snake | 2.862.551.546 |
+| 96 | 97 | Uptown Funk | Mark Ronson com Bruno Mars | 2.860.918.876 |
+| 97 | 98 | Danza Kuduro | Don Omar com Lucenzo | 2.860.773.581 |
+| 98 | 99 | Africa | TOTO | 2.844.645.900 |
+| 99 | 100 | One Kiss | Calvin Harris com Dua Lipa | 2.841.840.962 |
+| 100 | 101 | Don't Stop Me Now | Queen | 2.836.639.533 |
+| 101 | 102 | We Don't Talk Anymore | Charlie Puth com Selena Gomez | 2.834.113.897 |
+| 102 | 103 | Somewhere Only We Know | Keane | 2.805.365.258 |
+| 103 | 104 | Night Changes | One Direction | 2.803.695.791 |
+| 104 | 105 | LA CANCIÓN | J Balvin com Bad Bunny | 2.792.956.893 |
+| 105 | 106 | Everybody Wants To Rule The World | Tears For Fears | 2.791.082.015 |
+| 106 | 107 | Hips Don't Lie | Shakira com Wyclef Jean | 2.781.839.191 |
+| 107 | 108 | Someone Like You | Adele | 2.770.560.193 |
+| 108 | 109 | We Found Love | Calvin Harris com Rihanna | 2.764.212.732 |
+| 109 | 110 | good 4 u | Olivia Rodrigo | 2.764.118.748 |
+| 110 | 111 | Happier | Marshmello com Bastille | 2.745.362.029 |
+| 111 | 112 | Lose Control | Teddy Swims | 2.744.497.852 |
+| 112 | 113 | APT. | ROSÉ com Bruno Mars | 2.724.640.047 |
+| 113 | 114 | Gangsta's Paradise | Coolio com L.V. | 2.723.301.707 |
+| 114 | 115 | Levitating | Dua Lipa | 2.721.009.133 |
+| 115 | 116 | SICKO MODE | Travis Scott com Drake | 2.715.199.443 |
+| 116 | 117 | Lush Life | Zara Larsson | 2.708.662.515 |
+| 117 | 118 | Attention | Charlie Puth | 2.703.379.713 |
+| 118 | 119 | Me Rehúso | Danny Ocean | 2.699.047.750 |
+| 119 | 120 | The Less I Know The Better | Tame Impala | 2.698.360.364 |
+| 120 | 121 | Stitches | Shawn Mendes | 2.697.864.149 |
+| 121 | 122 | Apocalypse | Cigarettes After Sex | 2.691.651.570 |
+| 122 | 123 | Blank Space | Taylor Swift | 2.687.723.515 |
+| 123 | 124 | 7 Years | Lukas Graham | 2.676.742.655 |
+| 124 | 125 | Somebody That I Used To Know | Gotye com Kimbra | 2.676.046.905 |
+| 125 | 126 | New Rules | Dua Lipa | 2.675.721.622 |
+| 126 | 127 | Pumped Up Kicks | Foster The People | 2.671.669.481 |
+| 127 | 128 | I'm Not The Only One | Sam Smith | 2.660.960.569 |
+| 128 | 129 | Mockingbird | Eminem | 2.660.920.885 |
 
 <!-- tabela:fim -->
 
