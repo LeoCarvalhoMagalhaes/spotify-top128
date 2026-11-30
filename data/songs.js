@@ -2,13 +2,13 @@
 window.SPOTIFY_TOP128_DATA = {
   "meta": {
     "schemaVersion": 1,
-    "dataVersion": "kworb-2026-11-29",
+    "dataVersion": "kworb-2026-11-30",
     "title": "Spotify Top 128 — The Ultimate Music Bracket",
-    "referenceDate": "2026-11-29",
+    "referenceDate": "2026-11-30",
     "source": {
       "name": "Kworb — Spotify Most Streamed Songs of All Time",
       "url": "https://kworb.net/spotify/songs.html",
-      "consultedAt": "2026-11-29",
+      "consultedAt": "2026-11-30",
       "note": "Streams acumulados por faixa no Spotify, atualizados diariamente pelo Kworb."
     },
     "crossCheck": {
@@ -24,7 +24,7 @@ window.SPOTIFY_TOP128_DATA = {
         "rank": 74,
         "artist": "Dream Supplier",
         "title": "Clean Baby Sleep White Noise (Loopable)",
-        "streams": 3143582684,
+        "streams": 3144810335,
         "reason": "Não é uma música (ruído/sons para dormir)."
       }
     ],
@@ -38,8 +38,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "Blinding Lights",
       "artist": "The Weeknd",
       "features": [],
-      "streams": 5700670442,
-      "dailyStreams": 1258077,
+      "streams": 5701901815,
+      "dailyStreams": 1231373,
       "spotifyId": "3iRwigDWGH0z3R3wFmYmBW",
       "creditsSource": "wikipedia"
     },
@@ -50,8 +50,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "Shape of You",
       "artist": "Ed Sheeran",
       "features": [],
-      "streams": 5208870569,
-      "dailyStreams": 1425102,
+      "streams": 5210298011,
+      "dailyStreams": 1427442,
       "spotifyId": "7qiZfU4dY1lWllzX7mPBI3",
       "creditsSource": "wikipedia"
     },
@@ -62,8 +62,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "Sweater Weather",
       "artist": "The Neighbourhood",
       "features": [],
-      "streams": 5064370109,
-      "dailyStreams": 2206137,
+      "streams": 5066535302,
+      "dailyStreams": 2165193,
       "spotifyId": "00xYOITpx6SEi1ntfdlA39",
       "creditsSource": "wikipedia"
     },
@@ -76,8 +76,8 @@ window.SPOTIFY_TOP128_DATA = {
       "features": [
         "Daft Punk"
       ],
-      "streams": 4892139378,
-      "dailyStreams": 1691554,
+      "streams": 4893793956,
+      "dailyStreams": 1654578,
       "spotifyId": "7MXVkk9YMctZqd1Srtv4MB",
       "creditsSource": "wikipedia"
     },
@@ -88,8 +88,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "As It Was",
       "artist": "Harry Styles",
       "features": [],
-      "streams": 4733699673,
-      "dailyStreams": 1350354,
+      "streams": 4735016650,
+      "dailyStreams": 1316977,
       "spotifyId": "4Dvkj6JhhA12EX05fT7y2e",
       "creditsSource": "wikipedia"
     },
@@ -103,8 +103,8 @@ window.SPOTIFY_TOP128_DATA = {
         "Wizkid",
         "Kyla"
       ],
-      "streams": 4588035175,
-      "dailyStreams": 1483089,
+      "streams": 4590866230,
+      "dailyStreams": 1347396,
       "spotifyId": "1zi7xx7UVEFkmKfv06H8x0",
       "creditsSource": "wikipedia"
     },
@@ -117,8 +117,8 @@ window.SPOTIFY_TOP128_DATA = {
       "features": [
         "Swae Lee"
       ],
-      "streams": 4576893037,
-      "dailyStreams": 1388711,
+      "streams": 4579564771,
+      "dailyStreams": 1278922,
       "spotifyId": "0RiRZpuVRbi7oqRdSMwhQY",
       "creditsSource": "wikipedia"
     },
@@ -129,8 +129,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "Someone You Loved",
       "artist": "Lewis Capaldi",
       "features": [],
-      "streams": 4512545382,
-      "dailyStreams": 972369,
+      "streams": 4513487118,
+      "dailyStreams": 950915,
       "spotifyId": "0vGWBo1b6KyE9klUQfxqwJ",
       "creditsSource": "wikipedia"
     },
@@ -141,8 +141,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "Perfect",
       "artist": "Ed Sheeran",
       "features": [],
-      "streams": 4202611928,
-      "dailyStreams": 1125855,
+      "streams": 4203809264,
+      "dailyStreams": 1197336,
       "spotifyId": "0tgVpDi06FyKpA1z0VMD4v",
       "creditsSource": "wikipedia"
     },
@@ -155,8 +155,8 @@ window.SPOTIFY_TOP128_DATA = {
       "features": [
         "Bruno Mars"
       ],
-      "streams": 4177107879,
-      "dailyStreams": 2248947,
+      "streams": 4179327600,
+      "dailyStreams": 2219721,
       "spotifyId": "7so0lgd0zP2Sbgs2d7a1SZ",
       "creditsSource": "wikipedia"
     },
@@ -167,8 +167,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "STAY",
       "artist": "The Kid LAROI",
       "features": [],
-      "streams": 4150847756,
-      "dailyStreams": 947386,
+      "streams": 4151785801,
+      "dailyStreams": 938045,
       "spotifyId": "567e29TDzLwZwfDuEpGTwo",
       "creditsSource": "kworb-main-artist"
     },
@@ -179,8 +179,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "I Wanna Be Yours",
       "artist": "Arctic Monkeys",
       "features": [],
-      "streams": 4140636745,
-      "dailyStreams": 1940203,
+      "streams": 4142546305,
+      "dailyStreams": 1909560,
       "spotifyId": "5XeFesFbtLpXzIVDNQP22n",
       "creditsSource": "wikipedia"
     },
@@ -191,8 +191,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "BIRDS OF A FEATHER",
       "artist": "Billie Eilish",
       "features": [],
-      "streams": 4132677579,
-      "dailyStreams": 1978311,
+      "streams": 4134567344,
+      "dailyStreams": 1889765,
       "spotifyId": "6dOtVTDdiauQNBQEDOtlAB",
       "creditsSource": "wikipedia"
     },
@@ -203,8 +203,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "Yellow",
       "artist": "Coldplay",
       "features": [],
-      "streams": 4113916667,
-      "dailyStreams": 1559813,
+      "streams": 4115413528,
+      "dailyStreams": 1526690,
       "spotifyId": "3AJwUDP919kvQ9QcozQPxg",
       "creditsSource": "wikipedia"
     },
@@ -215,8 +215,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "The Night We Met",
       "artist": "Lord Huron",
       "features": [],
-      "streams": 4062293548,
-      "dailyStreams": 1565200,
+      "streams": 4065358345,
+      "dailyStreams": 1522498,
       "spotifyId": "3hRV0jL3vUpRrcy398teAU",
       "creditsSource": "wikipedia"
     },
@@ -227,8 +227,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "Riptide",
       "artist": "Vance Joy",
       "features": [],
-      "streams": 4032967136,
-      "dailyStreams": 1397827,
+      "streams": 4034314547,
+      "dailyStreams": 1347411,
       "spotifyId": "2uXlHCUbq9OMUwx3hrk06o",
       "creditsSource": "wikipedia"
     },
@@ -239,8 +239,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "Believer",
       "artist": "Imagine Dragons",
       "features": [],
-      "streams": 4028495467,
-      "dailyStreams": 882726,
+      "streams": 4029369233,
+      "dailyStreams": 873766,
       "spotifyId": "0pqnGHJpmpxLKifKRmU6WP",
       "creditsSource": "wikipedia"
     },
@@ -251,8 +251,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "Heat Waves",
       "artist": "Glass Animals",
       "features": [],
-      "streams": 4012124841,
-      "dailyStreams": 1123302,
+      "streams": 4013240417,
+      "dailyStreams": 1115576,
       "spotifyId": "4TPrUBWVY8y0X5RCh4QDfJ",
       "creditsSource": "wikipedia"
     },
@@ -265,8 +265,8 @@ window.SPOTIFY_TOP128_DATA = {
       "features": [
         "Halsey"
       ],
-      "streams": 3976863219,
-      "dailyStreams": 1227119,
+      "streams": 3978059949,
+      "dailyStreams": 1196730,
       "spotifyId": "7BKLCZ1jbUBVqRi2FVlTVw",
       "creditsSource": "wikipedia"
     },
@@ -279,8 +279,8 @@ window.SPOTIFY_TOP128_DATA = {
       "features": [
         "Khalid"
       ],
-      "streams": 3951629929,
-      "dailyStreams": 998431,
+      "streams": 3952574583,
+      "dailyStreams": 944654,
       "spotifyId": "0u2P5u6lvoDfwTYjAADbn4",
       "creditsSource": "wikipedia"
     },
@@ -291,8 +291,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "Every Breath You Take",
       "artist": "The Police",
       "features": [],
-      "streams": 3905692673,
-      "dailyStreams": 1894933,
+      "streams": 3907543321,
+      "dailyStreams": 1877171,
       "spotifyId": "1JSTJqkT5qHq8MDJnJbRE1",
       "creditsSource": "wikipedia"
     },
@@ -303,8 +303,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "Iris",
       "artist": "The Goo Goo Dolls",
       "features": [],
-      "streams": 3898118887,
-      "dailyStreams": 2176558,
+      "streams": 3900229401,
+      "dailyStreams": 2143536,
       "spotifyId": "6Qyc6fS4DsZjB2mRW9DsQs",
       "creditsSource": "wikipedia"
     },
@@ -317,8 +317,8 @@ window.SPOTIFY_TOP128_DATA = {
       "features": [
         "Coldplay"
       ],
-      "streams": 3854617397,
-      "dailyStreams": 1036675,
+      "streams": 3855608135,
+      "dailyStreams": 990738,
       "spotifyId": "6RUKPb4LETWmmr3iAEQktW",
       "creditsSource": "wikipedia"
     },
@@ -329,8 +329,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "Another Love",
       "artist": "Tom Odell",
       "features": [],
-      "streams": 3789801158,
-      "dailyStreams": 1257833,
+      "streams": 3791038568,
+      "dailyStreams": 1237410,
       "spotifyId": "3JvKfv6T31zO0ini8iNItO",
       "creditsSource": "wikipedia"
     },
@@ -341,8 +341,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "Say You Won't Let Go",
       "artist": "James Arthur",
       "features": [],
-      "streams": 3754536986,
-      "dailyStreams": 749842,
+      "streams": 3755250760,
+      "dailyStreams": 713774,
       "spotifyId": "0p6RzKrGeXzyYYd2RZPKd8",
       "creditsSource": "wikipedia"
     },
@@ -353,8 +353,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "Counting Stars",
       "artist": "OneRepublic",
       "features": [],
-      "streams": 3748641967,
-      "dailyStreams": 1275123,
+      "streams": 3749853494,
+      "dailyStreams": 1211527,
       "spotifyId": "2tpWsVSb9UEmDRxAl1zhX1",
       "creditsSource": "wikipedia"
     },
@@ -365,8 +365,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "Take Me To Church",
       "artist": "Hozier",
       "features": [],
-      "streams": 3668333438,
-      "dailyStreams": 972481,
+      "streams": 3669275699,
+      "dailyStreams": 942261,
       "spotifyId": "1CS7Sd1u5tWkstBhpssyjP",
       "creditsSource": "wikipedia"
     },
@@ -374,11 +374,11 @@ window.SPOTIFY_TOP128_DATA = {
       "id": "kw-028",
       "rank": 28,
       "seed": 28,
-      "title": "Locked out of Heaven",
+      "title": "Locked Out of Heaven",
       "artist": "Bruno Mars",
       "features": [],
-      "streams": 3632147185,
-      "dailyStreams": 1646139,
+      "streams": 3633737873,
+      "dailyStreams": 1609793,
       "spotifyId": "3w3y8KPTfNeOKPiqUTakBh",
       "creditsSource": "wikipedia"
     },
@@ -389,8 +389,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "Mr. Brightside",
       "artist": "The Killers",
       "features": [],
-      "streams": 3630909440,
-      "dailyStreams": 2114179,
+      "streams": 3632974740,
+      "dailyStreams": 2065300,
       "spotifyId": "2RvbnvBX3XKkHy8daq3PUT",
       "creditsSource": "wikipedia"
     },
@@ -401,8 +401,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "Viva La Vida",
       "artist": "Coldplay",
       "features": [],
-      "streams": 3630637504,
-      "dailyStreams": 1273888,
+      "streams": 3631884157,
+      "dailyStreams": 1260270,
       "spotifyId": "2LnmFzNEQ2N79WVCWQzKwz",
       "creditsSource": "wikipedia"
     },
@@ -413,8 +413,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "Photograph",
       "artist": "Ed Sheeran",
       "features": [],
-      "streams": 3629332404,
-      "dailyStreams": 1020997,
+      "streams": 3631237573,
+      "dailyStreams": 927249,
       "spotifyId": "3FSPaBp49Clqq2p4zc9dbA",
       "creditsSource": "wikipedia"
     },
@@ -427,8 +427,8 @@ window.SPOTIFY_TOP128_DATA = {
       "features": [
         "Ray Dalton"
       ],
-      "streams": 3605135407,
-      "dailyStreams": 986631,
+      "streams": 3606069400,
+      "dailyStreams": 933993,
       "spotifyId": "22skzmqfdWrjJylampe0kt",
       "creditsSource": "wikipedia"
     },
@@ -436,11 +436,11 @@ window.SPOTIFY_TOP128_DATA = {
       "id": "kw-033",
       "rank": 33,
       "seed": 33,
-      "title": "Just The Way You Are",
+      "title": "Just the Way You Are",
       "artist": "Bruno Mars",
       "features": [],
-      "streams": 3587473322,
-      "dailyStreams": 1343472,
+      "streams": 3588784787,
+      "dailyStreams": 1327468,
       "spotifyId": "47Slg6LuqLaX0VodpSCvPt",
       "creditsSource": "wikipedia"
     },
@@ -451,8 +451,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "Dance Monkey",
       "artist": "Tones And I",
       "features": [],
-      "streams": 3553155317,
-      "dailyStreams": 516980,
+      "streams": 3553671782,
+      "dailyStreams": 516465,
       "spotifyId": "2N8m6CYs74qQO4mjVcXO30",
       "creditsSource": "wikipedia"
     },
@@ -463,8 +463,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "Cruel Summer",
       "artist": "Taylor Swift",
       "features": [],
-      "streams": 3547532421,
-      "dailyStreams": 760822,
+      "streams": 3548915028,
+      "dailyStreams": 653372,
       "spotifyId": "1BxfuPKGuaTgP7aM0Bbdwr",
       "creditsSource": "wikipedia"
     },
@@ -475,8 +475,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "Die For You",
       "artist": "The Weeknd",
       "features": [],
-      "streams": 3523980297,
-      "dailyStreams": 1352226,
+      "streams": 3525301504,
+      "dailyStreams": 1321207,
       "spotifyId": "2Ch7LmS7r2Gy2kc64wv3Bz",
       "creditsSource": "wikipedia"
     },
@@ -487,8 +487,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "That's What I Like",
       "artist": "Bruno Mars",
       "features": [],
-      "streams": 3495551349,
-      "dailyStreams": 1483578,
+      "streams": 3497021505,
+      "dailyStreams": 1470156,
       "spotifyId": "0KKkJNfGyhkQ5aFogxQAPU",
       "creditsSource": "wikipedia"
     },
@@ -501,8 +501,8 @@ window.SPOTIFY_TOP128_DATA = {
       "features": [
         "21 Savage"
       ],
-      "streams": 3493852481,
-      "dailyStreams": 498009,
+      "streams": 3494326526,
+      "dailyStreams": 474045,
       "spotifyId": "0e7ipj03S05BNilyu5bRzt",
       "creditsSource": "wikipedia"
     },
@@ -513,8 +513,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "In the End",
       "artist": "Linkin Park",
       "features": [],
-      "streams": 3488145460,
-      "dailyStreams": 1549830,
+      "streams": 3489581693,
+      "dailyStreams": 1436233,
       "spotifyId": "60a0Rd6pjrkxjPbaKzXjfq",
       "creditsSource": "wikipedia"
     },
@@ -527,8 +527,8 @@ window.SPOTIFY_TOP128_DATA = {
       "features": [
         "Camila Cabello"
       ],
-      "streams": 3483487911,
-      "dailyStreams": 799294,
+      "streams": 3484270586,
+      "dailyStreams": 782675,
       "spotifyId": "6v3KW9xbzN5yKLt9YKDYA2",
       "creditsSource": "wikipedia"
     },
@@ -539,8 +539,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "Watermelon Sugar",
       "artist": "Harry Styles",
       "features": [],
-      "streams": 3450685361,
-      "dailyStreams": 703309,
+      "streams": 3451361348,
+      "dailyStreams": 675987,
       "spotifyId": "6UelLqGlWMcVH1E5c4H7lY",
       "creditsSource": "wikipedia"
     },
@@ -551,8 +551,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "Love Yourself",
       "artist": "Justin Bieber",
       "features": [],
-      "streams": 3441330705,
-      "dailyStreams": 1147060,
+      "streams": 3442429671,
+      "dailyStreams": 1098966,
       "spotifyId": "50kpGaPAhYJ3sGmk6vplg0",
       "creditsSource": "wikipedia"
     },
@@ -563,8 +563,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "Billie Jean",
       "artist": "Michael Jackson",
       "features": [],
-      "streams": 3400464718,
-      "dailyStreams": 1827810,
+      "streams": 3402350302,
+      "dailyStreams": 1885584,
       "spotifyId": "6vR5u5b8JeRESx5nZaIWx6",
       "creditsSource": "wikipedia"
     },
@@ -575,8 +575,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "When I Was Your Man",
       "artist": "Bruno Mars",
       "features": [],
-      "streams": 3381102309,
-      "dailyStreams": 1117701,
+      "streams": 3382175425,
+      "dailyStreams": 1073116,
       "spotifyId": "0nJW01T7XtvILxQgC5J7Wh",
       "creditsSource": "wikipedia"
     },
@@ -587,8 +587,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "Don’t Start Now",
       "artist": "Dua Lipa",
       "features": [],
-      "streams": 3374740282,
-      "dailyStreams": 655352,
+      "streams": 3375356417,
+      "dailyStreams": 635743,
       "spotifyId": "2ThsBNtjuUEERqcpXQEoYR",
       "creditsSource": "wikipedia"
     },
@@ -599,8 +599,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "Circles",
       "artist": "Post Malone",
       "features": [],
-      "streams": 3353292660,
-      "dailyStreams": 926783,
+      "streams": 3354202991,
+      "dailyStreams": 938686,
       "spotifyId": "21jGcNKet2qwijlDFuPiPb",
       "creditsSource": "wikipedia"
     },
@@ -611,8 +611,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "Bohemian Rhapsody",
       "artist": "Queen",
       "features": [],
-      "streams": 3348240615,
-      "dailyStreams": 999111,
+      "streams": 3349245196,
+      "dailyStreams": 1004581,
       "spotifyId": "4u7EnebtmKWzUH433cf5Qv",
       "creditsSource": "wikipedia"
     },
@@ -625,8 +625,8 @@ window.SPOTIFY_TOP128_DATA = {
       "features": [
         "Justin Bieber"
       ],
-      "streams": 3318235717,
-      "dailyStreams": 1261396,
+      "streams": 3319457013,
+      "dailyStreams": 1221296,
       "spotifyId": "0lYBSQXN6rCTvUZvg9S0lU",
       "creditsSource": "wikipedia"
     },
@@ -637,8 +637,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "Without Me",
       "artist": "Eminem",
       "features": [],
-      "streams": 3315677057,
-      "dailyStreams": 1128584,
+      "streams": 3317665341,
+      "dailyStreams": 923008,
       "spotifyId": "2RsTjad1nVUGrQmSoL1m8Y",
       "creditsSource": "wikipedia"
     },
@@ -649,8 +649,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "Wake Me Up",
       "artist": "Avicii",
       "features": [],
-      "streams": 3301342929,
-      "dailyStreams": 837072,
+      "streams": 3302155335,
+      "dailyStreams": 812406,
       "spotifyId": "0nrRP2bk19rLc0orkWPQk2",
       "creditsSource": "wikipedia"
     },
@@ -661,8 +661,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "Treat You Better",
       "artist": "Shawn Mendes",
       "features": [],
-      "streams": 3285953309,
-      "dailyStreams": 2061586,
+      "streams": 3287953469,
+      "dailyStreams": 2000160,
       "spotifyId": "3QGsuHI8jO1Rx4JWLUh9jd",
       "creditsSource": "wikipedia"
     },
@@ -673,8 +673,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "Thinking out Loud",
       "artist": "Ed Sheeran",
       "features": [],
-      "streams": 3285899730,
-      "dailyStreams": 918566,
+      "streams": 3286798924,
+      "dailyStreams": 899194,
       "spotifyId": "0k4nrrCsMr0Tao5WvQ8Osq",
       "creditsSource": "wikipedia"
     },
@@ -687,8 +687,8 @@ window.SPOTIFY_TOP128_DATA = {
       "features": [
         "Kendrick Lamar"
       ],
-      "streams": 3282717201,
-      "dailyStreams": 851770,
+      "streams": 3283528168,
+      "dailyStreams": 810967,
       "spotifyId": "6gBFPUFcJLzWGx4lenP6h2",
       "creditsSource": "wikipedia"
     },
@@ -699,8 +699,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "Creep",
       "artist": "Radiohead",
       "features": [],
-      "streams": 3281001032,
-      "dailyStreams": 1957948,
+      "streams": 3282868599,
+      "dailyStreams": 1867567,
       "spotifyId": "70LcF31zb1H0PyJoS1Sx1r",
       "creditsSource": "wikipedia"
     },
@@ -713,8 +713,8 @@ window.SPOTIFY_TOP128_DATA = {
       "features": [
         "SZA"
       ],
-      "streams": 3271169924,
-      "dailyStreams": 1316666,
+      "streams": 3272462912,
+      "dailyStreams": 1292988,
       "spotifyId": "3GCdLUSnKSMJhs4Tj6CV3s",
       "creditsSource": "wikipedia"
     },
@@ -722,24 +722,24 @@ window.SPOTIFY_TOP128_DATA = {
       "id": "kw-056",
       "rank": 56,
       "seed": 56,
-      "title": "Espresso",
-      "artist": "Sabrina Carpenter",
+      "title": "Beautiful Things",
+      "artist": "Benson Boone",
       "features": [],
-      "streams": 3270079644,
-      "dailyStreams": 1024720,
-      "spotifyId": "2LU2CYKUZUc1iAErxJb1dK",
+      "streams": 3271186330,
+      "dailyStreams": 1410188,
+      "spotifyId": "3xkHsmpQCBMytMJNiDf3Ii",
       "creditsSource": "wikipedia"
     },
     {
       "id": "kw-057",
       "rank": 57,
       "seed": 57,
-      "title": "Beautiful Things",
-      "artist": "Benson Boone",
+      "title": "Espresso",
+      "artist": "Sabrina Carpenter",
       "features": [],
-      "streams": 3269777072,
-      "dailyStreams": 1411118,
-      "spotifyId": "3xkHsmpQCBMytMJNiDf3Ii",
+      "streams": 3271087982,
+      "dailyStreams": 1016529,
+      "spotifyId": "2LU2CYKUZUc1iAErxJb1dK",
       "creditsSource": "wikipedia"
     },
     {
@@ -749,8 +749,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "All Of Me",
       "artist": "John Legend",
       "features": [],
-      "streams": 3259033470,
-      "dailyStreams": 957720,
+      "streams": 3259974942,
+      "dailyStreams": 941472,
       "spotifyId": "3U4isOIWM3VvDubwSI3y7a",
       "creditsSource": "wikipedia"
     },
@@ -761,8 +761,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "Stressed Out",
       "artist": "Twenty One Pilots",
       "features": [],
-      "streams": 3249574444,
-      "dailyStreams": 1020038,
+      "streams": 3250542224,
+      "dailyStreams": 967780,
       "spotifyId": "3CRDbSIZ4r5MsZ0YwxuEkn",
       "creditsSource": "wikipedia"
     },
@@ -785,8 +785,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "God's Plan",
       "artist": "Drake",
       "features": [],
-      "streams": 3244987518,
-      "dailyStreams": 921066,
+      "streams": 3246718795,
+      "dailyStreams": 821828,
       "spotifyId": "6DCZcSspjsKoFjzjrWoCdn",
       "creditsSource": "wikipedia"
     },
@@ -797,8 +797,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "Do I Wanna Know?",
       "artist": "Arctic Monkeys",
       "features": [],
-      "streams": 3242733728,
-      "dailyStreams": 1667988,
+      "streams": 3244322479,
+      "dailyStreams": 1588751,
       "spotifyId": "5FVd6KXrgO9B3JPmC8OPst",
       "creditsSource": "wikipedia"
     },
@@ -809,8 +809,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "The Hills",
       "artist": "The Weeknd",
       "features": [],
-      "streams": 3232142642,
-      "dailyStreams": 977949,
+      "streams": 3233106669,
+      "dailyStreams": 964027,
       "spotifyId": "7fBv7CLKzipRk6EC6TWHOB",
       "creditsSource": "wikipedia"
     },
@@ -823,8 +823,8 @@ window.SPOTIFY_TOP128_DATA = {
       "features": [
         "Bradley Cooper"
       ],
-      "streams": 3225019255,
-      "dailyStreams": 731135,
+      "streams": 3226313166,
+      "dailyStreams": 606734,
       "spotifyId": "6QfS2wq5sSC1xAJCQsTSlj",
       "creditsSource": "wikipedia"
     },
@@ -835,8 +835,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "Wonderwall",
       "artist": "Oasis",
       "features": [],
-      "streams": 3219389419,
-      "dailyStreams": 1712545,
+      "streams": 3221046416,
+      "dailyStreams": 1656997,
       "spotifyId": "5qqabIl2vWzo9ApSC317sa",
       "creditsSource": "wikipedia"
     },
@@ -849,8 +849,8 @@ window.SPOTIFY_TOP128_DATA = {
       "features": [
         "Kali Uchis"
       ],
-      "streams": 3214382832,
-      "dailyStreams": 1230358,
+      "streams": 3215628288,
+      "dailyStreams": 1245456,
       "spotifyId": "7KA4W4McWYRpgf0fWsJZWB",
       "creditsSource": "wikipedia"
     },
@@ -861,8 +861,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "Demons",
       "artist": "Imagine Dragons",
       "features": [],
-      "streams": 3210313688,
-      "dailyStreams": 882601,
+      "streams": 3211158115,
+      "dailyStreams": 844427,
       "spotifyId": "5VC29kHMkzcaorzPKUqJbl",
       "creditsSource": "wikipedia"
     },
@@ -873,8 +873,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "Smells Like Teen Spirit",
       "artist": "Nirvana",
       "features": [],
-      "streams": 3196213809,
-      "dailyStreams": 1322056,
+      "streams": 3197487303,
+      "dailyStreams": 1273494,
       "spotifyId": "4CeeEOM32jQcH3eN9Q2dGj",
       "creditsSource": "wikipedia"
     },
@@ -885,8 +885,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "Thunder",
       "artist": "Imagine Dragons",
       "features": [],
-      "streams": 3167350812,
-      "dailyStreams": 817633,
+      "streams": 3168142328,
+      "dailyStreams": 791516,
       "spotifyId": "1zB4vmk8tFRmM9UULNzbLB",
       "creditsSource": "wikipedia"
     },
@@ -899,8 +899,8 @@ window.SPOTIFY_TOP128_DATA = {
       "features": [
         "Swae Lee"
       ],
-      "streams": 3162649391,
-      "dailyStreams": 1277497,
+      "streams": 3163908355,
+      "dailyStreams": 1283256,
       "spotifyId": "3B54sVLJ402zGa6Xm4YGNe",
       "creditsSource": "wikipedia"
     },
@@ -911,8 +911,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "505",
       "artist": "Arctic Monkeys",
       "features": [],
-      "streams": 3158325310,
-      "dailyStreams": 1626413,
+      "streams": 3159922331,
+      "dailyStreams": 1597021,
       "spotifyId": "58ge6dfP91o9oXMzq3XkIS",
       "creditsSource": "wikipedia"
     },
@@ -925,8 +925,8 @@ window.SPOTIFY_TOP128_DATA = {
       "features": [
         "Latto"
       ],
-      "streams": 3157766684,
-      "dailyStreams": 898862,
+      "streams": 3158670431,
+      "dailyStreams": 909037,
       "spotifyId": "2HRgqmZQC0MC7GeNuDIXHN",
       "creditsSource": "wikipedia"
     },
@@ -937,8 +937,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "Sorry",
       "artist": "Justin Bieber",
       "features": [],
-      "streams": 3155675573,
-      "dailyStreams": 1066675,
+      "streams": 3156698112,
+      "dailyStreams": 1022539,
       "spotifyId": "1KtogTnUKQzEKdF0ymAfnf",
       "creditsSource": "wikipedia"
     },
@@ -949,8 +949,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "No Role Modelz",
       "artist": "J. Cole",
       "features": [],
-      "streams": 3114325969,
-      "dailyStreams": 982913,
+      "streams": 3115291086,
+      "dailyStreams": 965117,
       "spotifyId": "68Dni7IE4VyPkTOH9mRWHr",
       "creditsSource": "wikipedia"
     },
@@ -961,8 +961,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "End of Beginning",
       "artist": "Djo",
       "features": [],
-      "streams": 3102546777,
-      "dailyStreams": 2204695,
+      "streams": 3104802658,
+      "dailyStreams": 2255881,
       "spotifyId": "3qhlB30KknSejmIvZZLjOD",
       "creditsSource": "wikipedia"
     },
@@ -973,8 +973,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "Lose Yourself",
       "artist": "Eminem",
       "features": [],
-      "streams": 3088922459,
-      "dailyStreams": 903768,
+      "streams": 3090507769,
+      "dailyStreams": 730691,
       "spotifyId": "1v7L65Lzy0j0vdpRjJewt1",
       "creditsSource": "wikipedia"
     },
@@ -985,8 +985,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "There's Nothing Holdin' Me Back",
       "artist": "Shawn Mendes",
       "features": [],
-      "streams": 3085375057,
-      "dailyStreams": 1387101,
+      "streams": 3086712196,
+      "dailyStreams": 1337139,
       "spotifyId": "3bBknFVxhFjBIFX91HcneQ",
       "creditsSource": "wikipedia"
     },
@@ -997,8 +997,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "The Scientist",
       "artist": "Coldplay",
       "features": [],
-      "streams": 3084516726,
-      "dailyStreams": 1019630,
+      "streams": 3085481182,
+      "dailyStreams": 981078,
       "spotifyId": "75JFxkI2RXiU7L9VXzMkle",
       "creditsSource": "wikipedia"
     },
@@ -1009,8 +1009,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "Don't Stop Believin'",
       "artist": "Journey",
       "features": [],
-      "streams": 3080617025,
-      "dailyStreams": 1038709,
+      "streams": 3081639015,
+      "dailyStreams": 1021990,
       "spotifyId": "5RKQ5NdjSh2QzD4MaunT91",
       "creditsSource": "wikipedia"
     },
@@ -1021,8 +1021,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "Dreams",
       "artist": "Fleetwood Mac",
       "features": [],
-      "streams": 3048228692,
-      "dailyStreams": 1405203,
+      "streams": 3049621882,
+      "dailyStreams": 1393190,
       "spotifyId": "1lbXEepatjRVjoG8pZMtdp",
       "creditsSource": "wikipedia"
     },
@@ -1033,8 +1033,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "Flowers",
       "artist": "Miley Cyrus",
       "features": [],
-      "streams": 3042667770,
-      "dailyStreams": 785195,
+      "streams": 3043416993,
+      "dailyStreams": 749223,
       "spotifyId": "7DSAEUvxU8FajXtRloy8M0",
       "creditsSource": "wikipedia"
     },
@@ -1045,8 +1045,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "HUMBLE.",
       "artist": "Kendrick Lamar",
       "features": [],
-      "streams": 3030173950,
-      "dailyStreams": 497592,
+      "streams": 3030648123,
+      "dailyStreams": 474173,
       "spotifyId": "7KXjTSCq5nL1LoYtL7XAwS",
       "creditsSource": "wikipedia"
     },
@@ -1057,8 +1057,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "drivers license",
       "artist": "Olivia Rodrigo",
       "features": [],
-      "streams": 3027054451,
-      "dailyStreams": 1001094,
+      "streams": 3028011483,
+      "dailyStreams": 979063,
       "spotifyId": "5wANPM4fQCJwkGd4rN57mH",
       "creditsSource": "wikipedia"
     },
@@ -1066,24 +1066,24 @@ window.SPOTIFY_TOP128_DATA = {
       "id": "kw-085",
       "rank": 85,
       "seed": 84,
-      "title": "Take on Me",
-      "artist": "a-ha",
+      "title": "Numb",
+      "artist": "Linkin Park",
       "features": [],
-      "streams": 3013088897,
-      "dailyStreams": 1137214,
-      "spotifyId": "3vSamvYCxvaBCV8YPkWIkN",
+      "streams": 3014272745,
+      "dailyStreams": 1239207,
+      "spotifyId": "1y1sChqjzdNWzwdHQADMrR",
       "creditsSource": "wikipedia"
     },
     {
       "id": "kw-086",
       "rank": 86,
       "seed": 85,
-      "title": "Numb",
-      "artist": "Linkin Park",
+      "title": "Take on Me",
+      "artist": "a-ha",
       "features": [],
-      "streams": 3013087711,
-      "dailyStreams": 1293381,
-      "spotifyId": "1y1sChqjzdNWzwdHQADMrR",
+      "streams": 3014225575,
+      "dailyStreams": 1136678,
+      "spotifyId": "3vSamvYCxvaBCV8YPkWIkN",
       "creditsSource": "wikipedia"
     },
     {
@@ -1093,8 +1093,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "bad guy",
       "artist": "Billie Eilish",
       "features": [],
-      "streams": 3011177001,
-      "dailyStreams": 425561,
+      "streams": 3011589505,
+      "dailyStreams": 412504,
       "spotifyId": "2Fxmhks0bxGSBdJ92vM42m",
       "creditsSource": "wikipedia"
     },
@@ -1108,8 +1108,8 @@ window.SPOTIFY_TOP128_DATA = {
         "JENNIE",
         "Lily-Rose Depp"
       ],
-      "streams": 2988111402,
-      "dailyStreams": 1874100,
+      "streams": 2989927911,
+      "dailyStreams": 1816509,
       "spotifyId": "7CyPwkp0oE8Ro9Dd5CUDjW",
       "creditsSource": "wikipedia"
     },
@@ -1120,8 +1120,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "7 rings",
       "artist": "Ariana Grande",
       "features": [],
-      "streams": 2983085352,
-      "dailyStreams": 756063,
+      "streams": 2983823955,
+      "dailyStreams": 738603,
       "spotifyId": "6ocbgoVGwYJhOv1GgI9NsF",
       "creditsSource": "wikipedia"
     },
@@ -1132,8 +1132,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "Sweet Child O' Mine",
       "artist": "Guns N' Roses",
       "features": [],
-      "streams": 2982414741,
-      "dailyStreams": 1295373,
+      "streams": 2983669150,
+      "dailyStreams": 1254409,
       "spotifyId": "7snQQk1zcKl8gZ92AnueZW",
       "creditsSource": "wikipedia"
     },
@@ -1144,8 +1144,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "Kill Bill",
       "artist": "SZA",
       "features": [],
-      "streams": 2955011621,
-      "dailyStreams": 767541,
+      "streams": 2955772109,
+      "dailyStreams": 760488,
       "spotifyId": "4zozL5lnFIG0P5ZZ7l2NcR",
       "creditsSource": "wikipedia"
     },
@@ -1156,8 +1156,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "Let Her Go",
       "artist": "Passenger",
       "features": [],
-      "streams": 2949834053,
-      "dailyStreams": 650250,
+      "streams": 2950421210,
+      "dailyStreams": 587157,
       "spotifyId": "4bzBPrGYD3fQfAadLgIiwT",
       "creditsSource": "wikipedia"
     },
@@ -1168,8 +1168,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "Save Your Tears",
       "artist": "The Weeknd",
       "features": [],
-      "streams": 2917941451,
-      "dailyStreams": 995030,
+      "streams": 2918898643,
+      "dailyStreams": 957192,
       "spotifyId": "6HcH1QtJDLSr2MK9ePUDL1",
       "creditsSource": "wikipedia"
     },
@@ -1182,8 +1182,8 @@ window.SPOTIFY_TOP128_DATA = {
       "features": [
         "Wiz Khalifa"
       ],
-      "streams": 2893728071,
-      "dailyStreams": 1323028,
+      "streams": 2895016743,
+      "dailyStreams": 1288672,
       "spotifyId": "1XGmzt0PVuFgQYYnV2It7A",
       "creditsSource": "wikipedia"
     },
@@ -1197,8 +1197,8 @@ window.SPOTIFY_TOP128_DATA = {
         "Dua Lipa",
         "PNAU"
       ],
-      "streams": 2866747918,
-      "dailyStreams": 669156,
+      "streams": 2867390414,
+      "dailyStreams": 642496,
       "spotifyId": "7rglLriMNBPAyuJOMGwi39",
       "creditsSource": "wikipedia"
     },
@@ -1212,8 +1212,8 @@ window.SPOTIFY_TOP128_DATA = {
         "MØ",
         "DJ Snake"
       ],
-      "streams": 2862551546,
-      "dailyStreams": 828118,
+      "streams": 2863342642,
+      "dailyStreams": 791096,
       "spotifyId": "7LHhNWdKxgg3yxBhfF1Onq",
       "creditsSource": "wikipedia"
     },
@@ -1221,28 +1221,28 @@ window.SPOTIFY_TOP128_DATA = {
       "id": "kw-097",
       "rank": 97,
       "seed": 96,
-      "title": "Uptown Funk",
-      "artist": "Mark Ronson",
+      "title": "Danza Kuduro",
+      "artist": "Don Omar",
       "features": [
-        "Bruno Mars"
+        "Lucenzo"
       ],
-      "streams": 2860918876,
-      "dailyStreams": 905638,
-      "spotifyId": "32OlwWuMpZ6b0aN2RZOeMS",
+      "streams": 2862221491,
+      "dailyStreams": 1447910,
+      "spotifyId": "3Jp89TtkR1IJAWQE5UDKuk",
       "creditsSource": "wikipedia"
     },
     {
       "id": "kw-098",
       "rank": 98,
       "seed": 97,
-      "title": "Danza Kuduro",
-      "artist": "Don Omar",
+      "title": "Uptown Funk",
+      "artist": "Mark Ronson",
       "features": [
-        "Lucenzo"
+        "Bruno Mars"
       ],
-      "streams": 2860773581,
-      "dailyStreams": 1430497,
-      "spotifyId": "3Jp89TtkR1IJAWQE5UDKuk",
+      "streams": 2861807226,
+      "dailyStreams": 888350,
+      "spotifyId": "32OlwWuMpZ6b0aN2RZOeMS",
       "creditsSource": "wikipedia"
     },
     {
@@ -1252,8 +1252,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "Africa",
       "artist": "TOTO",
       "features": [],
-      "streams": 2844645900,
-      "dailyStreams": 1130346,
+      "streams": 2845789512,
+      "dailyStreams": 1143612,
       "spotifyId": "2374M0fQpWi3dLnB54qaLX",
       "creditsSource": "wikipedia"
     },
@@ -1266,8 +1266,8 @@ window.SPOTIFY_TOP128_DATA = {
       "features": [
         "Dua Lipa"
       ],
-      "streams": 2841840962,
-      "dailyStreams": 639642,
+      "streams": 2842457094,
+      "dailyStreams": 616132,
       "spotifyId": "76dIZzTdrNO15mGBrU3MHi",
       "creditsSource": "wikipedia"
     },
@@ -1278,8 +1278,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "Don't Stop Me Now",
       "artist": "Queen",
       "features": [],
-      "streams": 2836639533,
-      "dailyStreams": 811465,
+      "streams": 2837446948,
+      "dailyStreams": 807415,
       "spotifyId": "5T8EDUDqKcs6OSOwEsfqG7",
       "creditsSource": "wikipedia"
     },
@@ -1292,8 +1292,8 @@ window.SPOTIFY_TOP128_DATA = {
       "features": [
         "Selena Gomez"
       ],
-      "streams": 2834113897,
-      "dailyStreams": 1162109,
+      "streams": 2835229862,
+      "dailyStreams": 1115965,
       "spotifyId": "54PbBpquVfhfrwRwvjSXbI",
       "creditsSource": "official-credits"
     },
@@ -1304,8 +1304,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "Somewhere Only We Know",
       "artist": "Keane",
       "features": [],
-      "streams": 2805365258,
-      "dailyStreams": 1229413,
+      "streams": 2806559958,
+      "dailyStreams": 1203504,
       "spotifyId": "1SKPmfSYaPsETbRHaiA18G",
       "creditsSource": "official-credits"
     },
@@ -1316,8 +1316,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "Night Changes",
       "artist": "One Direction",
       "features": [],
-      "streams": 2803695791,
-      "dailyStreams": 995213,
+      "streams": 2804665369,
+      "dailyStreams": 969578,
       "spotifyId": "5O2P9iiztwhomNh8xkR9lJ",
       "creditsSource": "official-credits"
     },
@@ -1330,8 +1330,8 @@ window.SPOTIFY_TOP128_DATA = {
       "features": [
         "Bad Bunny"
       ],
-      "streams": 2792956893,
-      "dailyStreams": 994100,
+      "streams": 2794868225,
+      "dailyStreams": 919717,
       "spotifyId": "0fea68AdmYNygeTGI4RC18",
       "creditsSource": "official-credits"
     },
@@ -1342,8 +1342,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "Everybody Wants To Rule The World",
       "artist": "Tears For Fears",
       "features": [],
-      "streams": 2791082015,
-      "dailyStreams": 1195777,
+      "streams": 2792272162,
+      "dailyStreams": 1192962,
       "spotifyId": "2GOGDZ9wAJbmznIstAxiU4",
       "creditsSource": "official-credits"
     },
@@ -1356,8 +1356,8 @@ window.SPOTIFY_TOP128_DATA = {
       "features": [
         "Wyclef Jean"
       ],
-      "streams": 2781839191,
-      "dailyStreams": 1135705,
+      "streams": 2782963489,
+      "dailyStreams": 1124298,
       "spotifyId": "4NPA29e6xdKSLQuhkOe2iA",
       "creditsSource": "official-credits"
     },
@@ -1368,8 +1368,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "Someone Like You",
       "artist": "Adele",
       "features": [],
-      "streams": 2770560193,
-      "dailyStreams": 925692,
+      "streams": 2771444084,
+      "dailyStreams": 883891,
       "spotifyId": "1zwMYTA5nlNjZxYrvBB2pV",
       "creditsSource": "official-credits"
     },
@@ -1382,8 +1382,8 @@ window.SPOTIFY_TOP128_DATA = {
       "features": [
         "Rihanna"
       ],
-      "streams": 2764212732,
-      "dailyStreams": 1335279,
+      "streams": 2765489535,
+      "dailyStreams": 1276803,
       "spotifyId": "0385HqYimoTQaHZP17KwG1",
       "creditsSource": "official-credits"
     },
@@ -1394,8 +1394,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "good 4 u",
       "artist": "Olivia Rodrigo",
       "features": [],
-      "streams": 2764118748,
-      "dailyStreams": 554534,
+      "streams": 2764667144,
+      "dailyStreams": 548396,
       "spotifyId": "4ZtFanR9U6ndgddUvNcjcG",
       "creditsSource": "official-credits"
     },
@@ -1408,8 +1408,8 @@ window.SPOTIFY_TOP128_DATA = {
       "features": [
         "Bastille"
       ],
-      "streams": 2745362029,
-      "dailyStreams": 768961,
+      "streams": 2746113362,
+      "dailyStreams": 751333,
       "spotifyId": "7BqHUALzNBTanL6OvsqmC1",
       "creditsSource": "official-credits"
     },
@@ -1420,8 +1420,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "Lose Control",
       "artist": "Teddy Swims",
       "features": [],
-      "streams": 2744497852,
-      "dailyStreams": 1162922,
+      "streams": 2745635386,
+      "dailyStreams": 1150228,
       "spotifyId": "17phhZDn6oGtzMe56NuWvj",
       "creditsSource": "official-credits"
     },
@@ -1434,8 +1434,8 @@ window.SPOTIFY_TOP128_DATA = {
       "features": [
         "Bruno Mars"
       ],
-      "streams": 2724640047,
-      "dailyStreams": 1195070,
+      "streams": 2725825190,
+      "dailyStreams": 1190106,
       "spotifyId": "4wJ5Qq0jBN4ajy7ouZIV1c",
       "creditsSource": "official-credits"
     },
@@ -1448,8 +1448,8 @@ window.SPOTIFY_TOP128_DATA = {
       "features": [
         "L.V."
       ],
-      "streams": 2723301707,
-      "dailyStreams": 1034217,
+      "streams": 2724298514,
+      "dailyStreams": 996807,
       "spotifyId": "3iXI6ZaNBoL2dNv9K7LBh3",
       "creditsSource": "official-credits"
     },
@@ -1460,8 +1460,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "Levitating",
       "artist": "Dua Lipa",
       "features": [],
-      "streams": 2721009133,
-      "dailyStreams": 531585,
+      "streams": 2721516310,
+      "dailyStreams": 507177,
       "spotifyId": "49gruEYzuJZoy4R2q5xVlT",
       "creditsSource": "official-credits"
     },
@@ -1474,8 +1474,8 @@ window.SPOTIFY_TOP128_DATA = {
       "features": [
         "Drake"
       ],
-      "streams": 2715199443,
-      "dailyStreams": 776388,
+      "streams": 2715931719,
+      "dailyStreams": 732276,
       "spotifyId": "1YfBk0pJhG9JHV5Ni60IDZ",
       "creditsSource": "official-credits"
     },
@@ -1486,8 +1486,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "Lush Life",
       "artist": "Zara Larsson",
       "features": [],
-      "streams": 2708662515,
-      "dailyStreams": 1365374,
+      "streams": 2710036279,
+      "dailyStreams": 1373764,
       "spotifyId": "1rIKgCH4H52lrvDcz50hS8",
       "creditsSource": "official-credits"
     },
@@ -1498,8 +1498,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "Attention",
       "artist": "Charlie Puth",
       "features": [],
-      "streams": 2703379713,
-      "dailyStreams": 1003796,
+      "streams": 2704319680,
+      "dailyStreams": 939967,
       "spotifyId": "5cF0dROlMOK5uNZtivgu50",
       "creditsSource": "official-credits"
     },
@@ -1510,8 +1510,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "Me Rehúso",
       "artist": "Danny Ocean",
       "features": [],
-      "streams": 2699047750,
-      "dailyStreams": 1110537,
+      "streams": 2700193721,
+      "dailyStreams": 1145971,
       "spotifyId": "6ifUES3keWjwXgae8pXI3o",
       "creditsSource": "official-credits"
     },
@@ -1522,8 +1522,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "The Less I Know The Better",
       "artist": "Tame Impala",
       "features": [],
-      "streams": 2698360364,
-      "dailyStreams": 1097549,
+      "streams": 2699375582,
+      "dailyStreams": 1015218,
       "spotifyId": "6K4t31amVTZDgR3sKmwUJJ",
       "creditsSource": "official-credits"
     },
@@ -1534,8 +1534,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "Stitches",
       "artist": "Shawn Mendes",
       "features": [],
-      "streams": 2697864149,
-      "dailyStreams": 1073351,
+      "streams": 2698894285,
+      "dailyStreams": 1030136,
       "spotifyId": "4dLMVmmQC74C4p3AWdwhff",
       "creditsSource": "official-credits"
     },
@@ -1546,8 +1546,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "Apocalypse",
       "artist": "Cigarettes After Sex",
       "features": [],
-      "streams": 2691651570,
-      "dailyStreams": 1348655,
+      "streams": 2692979815,
+      "dailyStreams": 1328245,
       "spotifyId": "2N66X8ltrzANr0o6rfwIRi",
       "creditsSource": "kworb-main-artist"
     },
@@ -1558,8 +1558,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "Blank Space",
       "artist": "Taylor Swift",
       "features": [],
-      "streams": 2687723515,
-      "dailyStreams": 1172819,
+      "streams": 2689926213,
+      "dailyStreams": 1056467,
       "spotifyId": "1p80LdxRV74UKvL8gnD7ky",
       "creditsSource": "official-credits"
     },
@@ -1570,8 +1570,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "7 Years",
       "artist": "Lukas Graham",
       "features": [],
-      "streams": 2676742655,
-      "dailyStreams": 724133,
+      "streams": 2677456963,
+      "dailyStreams": 714308,
       "spotifyId": "0VQjTLPG8l3egUHmIxe265",
       "creditsSource": "official-credits"
     },
@@ -1584,8 +1584,8 @@ window.SPOTIFY_TOP128_DATA = {
       "features": [
         "Kimbra"
       ],
-      "streams": 2676046905,
-      "dailyStreams": 1045834,
+      "streams": 2677066964,
+      "dailyStreams": 1020059,
       "spotifyId": "4wCmqSrbyCgxEXROQE6vtV",
       "creditsSource": "official-credits"
     },
@@ -1596,8 +1596,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "New Rules",
       "artist": "Dua Lipa",
       "features": [],
-      "streams": 2675721622,
-      "dailyStreams": 599387,
+      "streams": 2676291058,
+      "dailyStreams": 569436,
       "spotifyId": "2xJCMIJfcNYDc5iR0sAm2O",
       "creditsSource": "official-credits"
     },
@@ -1608,8 +1608,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "Pumped Up Kicks",
       "artist": "Foster The People",
       "features": [],
-      "streams": 2671669481,
-      "dailyStreams": 870860,
+      "streams": 2672526364,
+      "dailyStreams": 856883,
       "spotifyId": "7w87IxuO7BDcJ3YUqCyMTT",
       "creditsSource": "official-credits"
     },
@@ -1620,8 +1620,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "I'm Not The Only One",
       "artist": "Sam Smith",
       "features": [],
-      "streams": 2660960569,
-      "dailyStreams": 804800,
+      "streams": 2661715617,
+      "dailyStreams": 767093,
       "spotifyId": "7795WJLVKJoAyVoOtCWqXN",
       "creditsSource": "official-credits"
     },
@@ -1632,8 +1632,8 @@ window.SPOTIFY_TOP128_DATA = {
       "title": "Mockingbird",
       "artist": "Eminem",
       "features": [],
-      "streams": 2660920885,
-      "dailyStreams": 828328,
+      "streams": 2661690920,
+      "dailyStreams": 770035,
       "spotifyId": "561jH07mF1jHuk7KlaeF0s",
       "creditsSource": "official-credits"
     }
